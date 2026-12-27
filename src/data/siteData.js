@@ -12,12 +12,12 @@ export const BUSINESS = {
   copyright: '© 2026 Harichandra Graphics. High quality printing.',
   logoUrl: 'https://harichandragraphics.com/assets/images/logo.svg',
   address: {
-    line1: 'Raj Complex, Shop No. 21, Bhosari,',
-    line2: 'Bhosari Industrial Estate, Pune - 411026',
-    region: 'Maharashtra',
-    country: 'India',
-    full: 'Harichandra Graphics, Raj Complex, Shop No. 21, Bhosari, Bhosari Industrial Estate, Pune - 411026',
-  },
+  line1: 'T-Block, Sr. No. 190, Opp. Bharat Gujar Gas,',
+  line2: 'Near Hotel Fern, Bhosari MIDC, Pune 411026',
+  region: 'Maharashtra',
+  country: 'India',
+  full: 'T-Block, Sr. No. 190, Opp. Bharat Gujar Gas, Near Hotel Fern, Bhosari MIDC, Pune 411026',
+},
   hours: {
     label: 'Open daily',
     range: '9:00 AM - 8:00 PM',
@@ -25,26 +25,29 @@ export const BUSINESS = {
     days: 'Monday – Sunday (7 days a week)',
   },
   contacts: [
-    {
-      name: 'Pritam H Lakhera',
-      phones: [
-        { display: '+91 95884 20074', raw: '919588420074', whatsapp: true, label: 'WhatsApp / Call' },
-        { display: '+91 84211 60551', raw: '918421160551', whatsapp: false, label: 'Call' },
-      ],
-    },
-    {
-      name: 'Pankaj H Lakhera',
-      phones: [
-        { display: '+91 97309 45808', raw: '919730945808', whatsapp: false, label: 'Call' },
-      ],
-    },
-  ],
+  {
+    phones: [
+      {
+        display: '+91 95884 20074',
+        raw: '919588420074',
+        whatsapp: true,
+        label: 'WhatsApp / Call',
+      },
+      {
+        display: '+91 9699610074',
+        raw: '919699610074',
+        whatsapp: false,
+        label: 'Call',
+      },
+    ],
+  },
+],
   primaryWhatsapp: '919588420074',
   email: 'harichandragraphics@gmail.com',
   mapsDirectionsUrl:
-    'https://www.google.com/maps/search/?api=1&query=Harichandra+Graphics+Raj+Complex+Bhosari+Industrial+Estate+Pune+411026',
+  'https://www.google.com/maps/search/?api=1&query=T-Block+Sr+No+190+Opp+Bharat+Gujar+Gas+Near+Hotel+Fern+Bhosari+MIDC+Pune+411026',
   mapsEmbedUrl:
-    'https://www.google.com/maps?q=Harichandra+Graphics+Raj+Complex+Bhosari+Industrial+Estate+Pune+411026&output=embed',
+  'https://www.google.com/maps?q=T-Block+Sr+No+190+Opp+Bharat+Gujar+Gas+Near+Hotel+Fern+Bhosari+MIDC+Pune+411026&output=embed',
   justdial: {
     rating: '5.0',
     ratingCount: 2,

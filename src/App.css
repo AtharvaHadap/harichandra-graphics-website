@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&display=swap');
 /* =====================================================
    HARICHANDRA GRAPHICS — MASTER STYLESHEET
    Refined Industrial-Editorial Print Studio Aesthetic
@@ -35,10 +36,8 @@
   position: relative;
   display: grid;
   place-items: center;
-  border-radius: 50%;
   overflow: hidden;
   flex-shrink: 0;
-  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.14);
 }
 
 .brand-mark img {
@@ -3177,19 +3176,22 @@ a.hero-badge:hover {
   overflow: hidden;
 }
 
+
 .intro-name {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
   align-items: baseline;
   color: #ffffff;
+  font-family: 'Cinzel', serif;
   font-size: clamp(27px, 5vw, 62px);
-  font-weight: 850;
+  font-weight: 700;
   line-height: 1.15;
   letter-spacing: -2px;
   white-space: nowrap;
   text-shadow: 0 5px 35px rgba(0,0,0,0.4);
 }
+
 
 .intro-name-accent {
   background: linear-gradient(90deg, #00d5ff, #f044a7, #ffad42);

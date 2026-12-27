@@ -33,6 +33,36 @@ export function Navbar({ onSelectService }) {
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
   const [isOpenNow, setIsOpenNow] = useState(getShopOpenStatus);
   const dropdownRef = useRef(null);
+    useEffect(() => {
+    const updateMegaPosition = () => {
+      const wrapper = dropdownRef.current;
+      if (!wrapper) return;
+
+      const rect = wrapper.getBoundingClientRect();
+      const screenWidth = document.documentElement.clientWidth;
+      const menuWidth = Math.min(980, screenWidth - 32);
+      const halfWidth = menuWidth / 2;
+      const center = rect.left + rect.width / 2;
+
+      const safeCenter = Math.max(
+        16 + halfWidth,
+        Math.min(center, screenWidth - 16 - halfWidth)
+      );
+
+      wrapper.style.setProperty(
+        '--mega-left',
+        `${safeCenter - rect.left}px`
+      );
+    };
+
+    updateMegaPosition();
+
+    window.addEventListener('resize', updateMegaPosition);
+
+    return () => {
+      window.removeEventListener('resize', updateMegaPosition);
+    };
+  }, [dropdownOpen, scrolled]);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 36);

@@ -155,9 +155,10 @@
 .mega-menu {
   position: absolute;
   top: calc(100% + 14px);
-  left: 50%;
-  transform: translateX(-50%);
-  width: min(980px, 92vw);
+  left: var(--mega-left, 50%);
+  translate: -50% 0;
+  width: min(980px, calc(100vw - 32px));
+  box-sizing: border-box;
   padding: 24px;
   background: var(--ink-900);
   border: 1px solid rgba(255, 255, 255, 0.14);

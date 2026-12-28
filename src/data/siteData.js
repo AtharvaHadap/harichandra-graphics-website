@@ -9,7 +9,7 @@ export const BUSINESS = {
   heroLead:
     'From ID cards and visiting cards to shop sign boards and vinyl, Harichandra Graphics designs and prints it all in Bhosari, Pune.',
   foundingYear: 2017,
-  copyright: '© 2026 Harichandra Graphics. High quality printing.',
+  copyright: '© 2027 Harichandra Graphics. High quality printing.',
   logoUrl: 'https://harichandragraphics.com/assets/images/logo.svg',
   address: {
   line1: 'T-Block, Sr. No. 190, Opp. Bharat Gujar Gas,',
@@ -619,6 +619,25 @@ export const SHOWCASE_ITEMS = [
     caption: 'Gallery-ready canvas prints, retro wall posters, vinyl rolls, and custom branding colour work.',
   },
 ];
+
+const existingShowcaseImages = new Set(
+  SHOWCASE_ITEMS.map((item) => item.imageKey)
+);
+
+SERVICES.forEach((service) => {
+  if (!existingShowcaseImages.has(service.imageKey)) {
+    SHOWCASE_ITEMS.push({
+      id: `showcase-${service.slug}`,
+      title: service.title,
+      category: service.category,
+      imageKey: service.imageKey,
+      caption: service.description,
+    });
+
+    existingShowcaseImages.add(service.imageKey);
+  }
+});
+
 
 export const FOOTER_POPULAR_SLUGS = [
   'id-cards',

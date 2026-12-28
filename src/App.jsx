@@ -40,6 +40,22 @@ export default function App() {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, [location.pathname]);
+  useEffect(() => {
+  const protectImages = (event) => {
+    if (event.target instanceof Element &&
+        event.target.closest('img')) {
+      event.preventDefault();
+    }
+  };
+
+  document.addEventListener('contextmenu', protectImages);
+  document.addEventListener('dragstart', protectImages);
+
+  return () => {
+    document.removeEventListener('contextmenu', protectImages);
+    document.removeEventListener('dragstart', protectImages);
+  };
+}, []);
 
   const handleBrowseCategory = (category) => {
     setActiveCategory(category);

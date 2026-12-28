@@ -107,11 +107,9 @@ export function Footer({ onSelectService }) {
               <li>
                 <Phone size={14} aria-hidden="true" />
                 <span>
-                  <a href="tel:+919588420074">+91 95884 20074</a>
+                  <a href="tel:+919588420074">+91 9588420074</a>
                   <br />
-                  <a href="tel:+918421160551">+91 84211 60551</a>
-                  <br />
-                  <a href="tel:+919730945808">+91 97309 45808</a>
+                  <a href="tel:+919699610074">+91 9699610074</a>
                 </span>
               </li>
               <li>

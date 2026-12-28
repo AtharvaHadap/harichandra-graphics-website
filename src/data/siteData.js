@@ -130,7 +130,7 @@ export const SERVICES = [
     category: 'Stationery & Identity',
     originalGroup: 'Signs, stationery and more',
     featured: true,
-    imageKey: 'stationery',
+    imageKey: 'businessCards',
     startingRate: 'from ₹2 / piece',
   },
   {
@@ -149,7 +149,7 @@ export const SERVICES = [
     category: 'Printing & Branding',
     originalGroup: 'Printing and branding',
     featured: true,
-    imageKey: 'hero',
+    imageKey: 'flexPrinting',
   },
   {
     slug: 'uv-printing',
@@ -176,7 +176,7 @@ export const SERVICES = [
     category: 'Printing & Branding',
     originalGroup: 'Printing and branding',
     featured: true,
-    imageKey: 'glassFilm',
+    imageKey: 'rollupStandee',
   },
   {
     slug: 'safety-5s-iso-posters',
@@ -195,7 +195,7 @@ export const SERVICES = [
     category: 'Stationery & Identity',
     originalGroup: 'Signs, stationery and more',
     featured: true,
-    imageKey: 'idCards',
+    imageKey: 'lanyardsBadges',
     startingRate: 'from ₹13 / piece',
   },
   {
@@ -215,7 +215,7 @@ export const SERVICES = [
     category: 'Printing & Branding',
     originalGroup: 'Printing and branding',
     featured: true,
-    imageKey: 'glassFilm',
+   imageKey: 'oneWayVision',
   },
   {
     slug: 'self-ink-rubber-stamps',
@@ -225,7 +225,7 @@ export const SERVICES = [
     category: 'Stationery & Identity',
     originalGroup: 'Signs, stationery and more',
     featured: true,
-    imageKey: 'stationery',
+    imageKey: 'rubberStamps',
   },
   {
     slug: 'retro-print',
@@ -234,7 +234,7 @@ export const SERVICES = [
     category: 'Printing & Branding',
     originalGroup: 'Printing and branding',
     featured: false,
-    imageKey: 'canvasVinyl',
+    imageKey: 'retroPrint',
   },
   {
     slug: 'frosted-glass-film-printing',
@@ -252,7 +252,7 @@ export const SERVICES = [
     category: 'Printing & Branding',
     originalGroup: 'Printing and branding',
     featured: false,
-    imageKey: 'glassFilm',
+    imageKey: 'wallBranding',
   },
   {
     slug: 'fabric-print',
@@ -281,7 +281,7 @@ export const SERVICES = [
     category: 'Industrial & Safety',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'industrial',
+    imageKey: 'highwaySigns',
   },
   {
     slug: 'brochures',
@@ -290,7 +290,7 @@ export const SERVICES = [
     category: 'Stationery & Identity',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'stationery',
+    imageKey: 'brochures',
     startingRate: '₹11 / piece',
   },
   {
@@ -301,7 +301,7 @@ export const SERVICES = [
     category: 'Printing & Branding',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'canvasVinyl',
+    imageKey: 'creativeAds',
   },
   {
     slug: 'certificates',
@@ -311,7 +311,7 @@ export const SERVICES = [
     category: 'Stationery & Identity',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'stationery',
+    imageKey: 'certificates',
   },
   {
     slug: 'invitation-leaflets',
@@ -321,7 +321,7 @@ export const SERVICES = [
     category: 'Stationery & Identity',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'stationery',
+    imageKey: 'invitationLeaflets',
   },
   {
     slug: 'letterheads',
@@ -342,7 +342,7 @@ export const SERVICES = [
     category: 'Stationery & Identity',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'hero',
+    imageKey: 'logoDesign',
   },
   {
     slug: 'ss-name-plate-etching-embossing',
@@ -352,7 +352,7 @@ export const SERVICES = [
     category: 'Signage & Fabrication',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'signage',
+    imageKey: 'ssNamePlates',
   },
   {
     slug: 'bungalow-ms-ss-letters',
@@ -362,7 +362,7 @@ export const SERVICES = [
     category: 'Signage & Fabrication',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'signage',
+    imageKey: 'bungalowLetters',
   },
   {
     slug: 'brass-letters',
@@ -372,7 +372,7 @@ export const SERVICES = [
     category: 'Signage & Fabrication',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'signage',
+    imageKey: 'brassLetters',
   },
   {
     slug: 'acrylic-led-boards',
@@ -382,7 +382,7 @@ export const SERVICES = [
     category: 'Signage & Fabrication',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'signage',
+    imageKey: 'acrylicLedBoards',
   },
   {
     slug: 'laser-engraving',
@@ -392,7 +392,7 @@ export const SERVICES = [
     category: 'Signage & Fabrication',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'signage',
+    imageKey: 'laserEngraving',
   },
   {
     slug: 'label-sticker-printing',
@@ -401,7 +401,7 @@ export const SERVICES = [
     category: 'Printing & Branding',
     originalGroup: 'Printing and branding',
     featured: false,
-    imageKey: 'canvasVinyl',
+    imageKey: 'labelStickerPrinting',
   },
   {
     slug: 'bill-book-printing',
@@ -410,7 +410,7 @@ export const SERVICES = [
     category: 'Stationery & Identity',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'stationery',
+    imageKey: 'billChallanBooks',
   },
   {
     slug: 'diary-printing',
@@ -419,7 +419,7 @@ export const SERVICES = [
     category: 'Apparel & Merchandise',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'stationery',
+    imageKey: 'diaryPrinting',
   },
   {
     slug: 't-shirt-logo-printing',
@@ -428,7 +428,7 @@ export const SERVICES = [
     category: 'Apparel & Merchandise',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'canvasVinyl',
+    imageKey: 'tshirtLogoPrinting',
   },
   {
     slug: 'mug-printing',
@@ -437,7 +437,7 @@ export const SERVICES = [
     category: 'Apparel & Merchandise',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'idCards',
+    imageKey: 'coffeeMugPrinting',
     startingRate: '₹80 / piece',
   },
   {
@@ -447,7 +447,7 @@ export const SERVICES = [
     category: 'Signage & Fabrication',
     originalGroup: 'Signs, stationery and more',
     featured: false,
-    imageKey: 'signage',
+    imageKey: 'acpPanelWork',
     startingRate: '₹160 / sq ft',
   },
 ];

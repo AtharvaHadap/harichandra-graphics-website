@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { BrandMark } from './BrandLogo';
+import symbolLogo from '../assets/harichandra-symbol.png';
 import { BUSINESS } from '../data/siteData';
 
 export function IntroAnimation({ onComplete }) {
@@ -40,12 +40,7 @@ export function IntroAnimation({ onComplete }) {
             transition={{ duration: 5, repeat: Infinity }}
           />
 
-          <motion.div
-            className="intro-orbit"
-            initial={{ opacity: 0, scale: 0.4, rotate: -90 }}
-            animate={{ opacity: 1, scale: 1, rotate: 0 }}
-            transition={{ duration: 1.2, ease: 'easeOut', delay: 0.3 }}
-          />
+        
 
           <div className="intro-center">
             <motion.div
@@ -54,7 +49,83 @@ export function IntroAnimation({ onComplete }) {
               animate={{ x: 0, opacity: 1, rotate: 0, scale: 1 }}
               transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1], delay: 0.5 }}
             >
-              <BrandMark size={132} />
+             <svg
+  width="172"
+  height="172"
+  viewBox="0 0 692 692"
+  style={{ overflow: 'visible' }}
+  aria-hidden="true"
+>
+  <defs>
+    <mask id="intro-main-logo-mask">
+      <rect width="692" height="692" fill="white" />
+      {[
+        [226, 9, 14],
+        [326, 34, 14],
+        [250, 68, 23],
+        [362, 65, 23],
+        [196, 82, 15],
+        [307, 74, 15],
+        [272, 111, 12],
+        [214, 125, 23],
+        [325, 122, 29],
+        [172, 139, 15],
+        [160, 195, 28],
+        [216, 218, 29],
+      ].map(([x, y, r], i) => (
+        <circle
+          key={i}
+          cx={x}
+          cy={y + 104}
+          r={r}
+          fill="black"
+        />
+      ))}
+    </mask>
+  </defs>
+
+  <image
+    href={symbolLogo}
+    width="692"
+    height="484"
+    y="104"
+    mask="url(#intro-main-logo-mask)"
+  />
+
+  {[
+    [226, 9, 10],
+    [326, 34, 10],
+    [250, 68, 19],
+    [362, 65, 19],
+    [196, 82, 11],
+    [307, 74, 12],
+    [272, 111, 9],
+    [214, 125, 19],
+    [325, 122, 25],
+    [172, 139, 12],
+    [160, 195, 24],
+    [216, 218, 25],
+  ].map(([x, y, r], i) => (
+    <motion.circle
+      key={i}
+      cx={x}
+      cy={y + 104}
+      r={r}
+      fill="#F472AD"
+      animate={{
+        y: [0, -30 - (i % 3) * 12, 0],
+        x: [0, -12 - (i % 4) * 5, 0],
+        opacity: [1, 0.65, 1],
+      }}
+      transition={{
+        duration: 1.8 + (i % 3) * 0.3,
+        delay: 1.3 + i * 0.06,
+        repeat: Infinity,
+        ease: 'easeInOut',
+      }}
+    />
+  ))}
+</svg>
             </motion.div>
 
             <div className="intro-wordmark">

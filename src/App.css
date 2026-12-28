@@ -3290,3 +3290,11 @@ a.hero-badge:hover {
     letter-spacing: 3px;
   }
 }
+
+/* Image download protection */
+img {
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
